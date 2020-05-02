@@ -17,7 +17,7 @@ The purpose of this repository is to document the clock system as found or guess
 In this sense, we document not just Lantiq CGU (which is a very especific region), but all related to the clock system as PMU or PCIe.
 
 ## Table of contents
-### Hardware
+### [Hardware](https://github.com/Mandrake-Lee/Lantiq_XWAY_CGU/wiki/Lantiq-XWAY-CGU-Hardware)
 1. Clock generation
 1. Clock fixed-ratio dividers
 1. Clock muxers
@@ -27,7 +27,7 @@ In this sense, we document not just Lantiq CGU (which is a very especific region
 ## Schematics
 1. VR9
 
-### Register region
+### Memory regions
 1. CGU
 1. PMU
 
