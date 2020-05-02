@@ -1,6 +1,8 @@
 # Lantiq XWAY CGU Hardware Clock Generation
 We define here as generation the escalation from a chrystal oscillator to higher frequencies via PLL's.
 
+![Lantiq clock generation VR9](https://github.com/Mandrake-Lee/Lantiq_XWAY_CGU/blob/master/Lantiq_clk_generation_VR9.PNG)
+
 ## Oscillator chrystal
 The root generation is always a chrystal present on board that can be visually located. For instance, in VR9 we can identify a 36MHz xtal.
 
