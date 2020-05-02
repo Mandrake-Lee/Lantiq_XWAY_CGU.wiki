@@ -1,0 +1,1 @@
+# Lantiq XWAY CGU Hardware CLK Generation
