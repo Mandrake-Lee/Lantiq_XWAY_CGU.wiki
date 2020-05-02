@@ -42,7 +42,7 @@ It's an integer-N PLL. It has the peculiarity to have 3 extra outputs called "Ph
 |pll0|1|
 |pll0_ps1|1/2|
 |pll0_ps2|2/3|
-|pll0_ps3|3/5|
+|pll0_ps3|6/10|
 
 ### PLL1
 It's a fractional-N PLL. It also has an extra output which seems to be a programmable divider.
