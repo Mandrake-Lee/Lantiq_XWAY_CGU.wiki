@@ -7,6 +7,6 @@ For a better approach, we have divided the way from the oscillator signal to a e
 
 1. [Clock generation](https://github.com/Mandrake-Lee/Lantiq_XWAY_CGU/wiki/Lantiq-XWAY-CGU-Hardware-Clock-Generation)
 1. [Clock dividers](https://github.com/Mandrake-Lee/Lantiq_XWAY_CGU/wiki/Lantiq-XWAY-CGU-Hardware-Clock-Dividers)
-1. Clock muxers
-1. Clock PMU (gating)
+1. [Clock muxers](https://github.com/Mandrake-Lee/Lantiq_XWAY_CGU/wiki/Lantiq-XWAY-CGU-Hardware-Clock-Muxers)
+1. Clock gating (PMU)
 1. Clock consumers
