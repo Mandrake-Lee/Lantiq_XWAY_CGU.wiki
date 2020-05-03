@@ -5,4 +5,8 @@ For a better approach, we have divided the way from the oscillator signal to a e
 
 ![Lantiq clock system block diagram](https://github.com/Mandrake-Lee/Lantiq_XWAY_CGU/blob/master/Lantiq_clk_blocks.PNG)
 
-1. [Clock generation](https://github.com/Mandrake-Lee/Lantiq_XWAY_CGU/wiki/Lantiq-XWAY-CGU-Hardware-CLK-Generation)
+1. [Clock generation](https://github.com/Mandrake-Lee/Lantiq_XWAY_CGU/wiki/Lantiq-XWAY-CGU-Hardware-Clock-Generation)
+1. Clock dividers
+1. Clock muxers
+1. Clock PMU (gating)
+1. Clock consumers
