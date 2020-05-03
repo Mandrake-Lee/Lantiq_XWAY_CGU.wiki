@@ -21,7 +21,6 @@ In this sense, we document not just Lantiq CGU (which is a very especific region
 ### Schematics
 1. [Lantiq VR9 CGU](https://github.com/Mandrake-Lee/Lantiq_XWAY_CGU/blob/master/VR9_CGU_v0_20200503.pdf)
 
-### Memory regions
-1. CGU
-1. PMU
+### [Memory regions](https://github.com/Mandrake-Lee/Lantiq_XWAY_CGU/wiki/Lantiq-XWAY-CGU-Memory-Regions)
 
+## References
