@@ -18,14 +18,8 @@ In this sense, we document not just Lantiq CGU (which is a very especific region
 
 ## Table of contents
 ### [Hardware](https://github.com/Mandrake-Lee/Lantiq_XWAY_CGU/wiki/Lantiq-XWAY-CGU-Hardware)
-1. Clock generation
-1. Clock fixed-ratio dividers
-1. Clock muxers
-1. PMU (clock gating)
-1. Clock consumers
-
-## Schematics
-1. VR9
+### Schematics
+1. [Lantiq VR9 CGU](https://github.com/Mandrake-Lee/Lantiq_XWAY_CGU/blob/master/VR9_CGU_v0_20200503.pdf)
 
 ### Memory regions
 1. CGU
