@@ -14,7 +14,7 @@ _Please note the term Lantiq XWAY is somehow ambiguous as it cover many generati
 ## Goal
 The purpose of this repository is to document the clock system as found or guessed out from the scattered sources available.
 
-In this sense, we document not just Lantiq CGU (which is a very especific region), but all related to the clock system as PMU or PCIe.
+In this sense, we document not just Lantiq CGU (which is a very especific region), but everything related to the clock system as PMU or PCIe.
 
 ## Table of contents
 ### [Hardware](https://github.com/Mandrake-Lee/Lantiq_XWAY_CGU/wiki/Lantiq-XWAY-CGU-Hardware)
