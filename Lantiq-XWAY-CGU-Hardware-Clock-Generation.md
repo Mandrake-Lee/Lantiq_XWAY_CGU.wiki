@@ -53,7 +53,7 @@ As a curiosity, PLL1 has some register values (FMOD_S) stored in PLL0 register p
 It's an integer-N PLL.
 
 ## Register layout
-This is the register layout as far as we know. Sometimes the sources are contradictory, giving different functions for the same register bit. However, the *ifxmips_clk.c* (see [here][1], [here][2] or [here][3]) series are quite consistent with the following definition that we must take as true for AR9, AR10 and VR9. The only source that differs is *clk-xway.c*[here][6], maybe because this is defining Danube SoC.
+This is the register layout as far as we know. Sometimes the sources are contradictory, giving different functions for the same register bit. However, the *ifxmips_clk.c* (see [here][1]) series are quite consistent with the following definition that we must take as true for AR9, AR10 and VR9. The only source that differs is [clk-xway.c][2], maybe because this is defining Danube SoC.
 
 | BIT | PLL0        | PLL1          | PLL2      |
 |-----|-------------|---------------|-----------|
@@ -107,3 +107,4 @@ This is the register layout as far as we know. Sometimes the sources are contrad
 
 
 [1]: https://github.com/uwehermann/easybox-904-lte-firmware/blob/master/package/infineon-utilities/feeds/ifx_feeds_uboot/open_uboot/patches/
+[2]: https://github.com/Cl3Kener/UBER-M/blob/master/arch/mips/lantiq/xway/clk-xway.c
